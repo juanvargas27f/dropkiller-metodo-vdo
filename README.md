@@ -73,4 +73,8 @@ dropkiller-metodo-vdo/
     └── adlibrary_extraer.js         # Cuenta anunciantes en la Biblioteca de anuncios de Meta
 ```
 
+## Uso
+
+Puedes descargar esta skill, usarla y modificarla para tu uso personal o el de tu negocio. No está permitido venderla ni publicar versiones modificadas como propias.
+
 Basada en los videos del canal de YouTube de Juan Vargas. Los números son los vigentes a noviembre de 2026.
