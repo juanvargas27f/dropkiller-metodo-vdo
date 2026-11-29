@@ -28,7 +28,7 @@ Si la persona no dice qué ruta quiere, usa la **ruta principal** (catálogo). L
 
 Las herramientas del MCP se llaman `search_products`, `semantic_search_products`, `search_ads`, etc., con un prefijo que cambia por instalación. Los parámetros verificados y las trampas conocidas están en [references/mcp-dropkiller.md](references/mcp-dropkiller.md); léelo antes de la primera llamada de la sesión, porque el servidor **ignora en silencio** los parámetros que no reconoce y una búsqueda mal armada devuelve resultados que parecen válidos.
 
-El MCP falla a ratos con "internal error", sobre todo con muchas llamadas a la vez: lanza como máximo 3 en paralelo y reintenta una vez la que falle.
+El MCP limita las llamadas a la vez: `search_ads` admite **máximo 2 simultáneas** (rechaza la tercera), y con las demás herramientas lanza como máximo 3 en paralelo. También falla a ratos con "internal error": reintenta una vez la que falle.
 
 Si las herramientas de Dropkiller no están disponibles, dilo: el MCP exige el plan Advance y se conecta en `https://app.dropkiller.com/api/mcp`.
 

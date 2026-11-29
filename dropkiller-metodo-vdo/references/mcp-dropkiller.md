@@ -6,7 +6,7 @@ Verificado en vivo el 17 de noviembre de 2026. El MCP cambia seguido; si algo no
 
 El servidor **ignora en silencio los parámetros que no reconoce**. Una llamada con un filtro mal escrito devuelve resultados sin ese filtro, sin error. Después de usar un filtro, confirma en las filas que se aplicó (por ejemplo, que ninguna pase de 2.000 ventas). Si un parámetro de esta lista no aparece en el esquema de la herramienta que ves, pruébalo igual y verifica: el esquema publicado ha ido por detrás del servidor.
 
-Falla a ratos con "internal error", sobre todo con muchas llamadas simultáneas (4 de 9 fallaron al lanzarlas juntas). Máximo 3 en paralelo; reintenta una vez.
+Límite de llamadas a la vez: `search_ads` admite **máximo 2 simultáneas**; el servidor rechaza la tercera. Con las demás herramientas, máximo 3 en paralelo. Además falla a ratos con "internal error", sobre todo con muchas llamadas simultáneas (4 de 9 fallaron al lanzarlas juntas); reintenta una vez la que falle.
 
 `maxProviders` **no funciona** (devolvió productos con 9 y 10 proveedores). El filtro de proveedores se hace leyendo `competition.providersCount` en cada fila.
 
